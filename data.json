@@ -1,0 +1,18 @@
+{
+  "packages": [
+    {
+      "id": 1,
+      "name": "Silver Package",
+      "price": "₹50,000",
+      "guests": "Up to 100 Guests",
+      "popular": false
+    },
+    {
+      "id": 2,
+      "name": "Gold Package",
+      "price": "₹1,00,000",
+      "guests": "Up to 300 Guests",
+      "popular": true
+    }
+  ]
+}

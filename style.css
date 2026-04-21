@@ -1,0 +1,14 @@
+:root {
+  --green:#2d6a2d; --green-dark:#1a4a1a; --green-light:#4a9a4a;
+  --gold:#c9973a; --gold-light:#f0d080; --gold-dark:#8b6914;
+  --red:#c0392b; --cream:#fdf9f2; --warm:#f5ede0;
+  --text:#1a1008; --muted:#7a6a58; --white:#fff;
+  --shadow:0 8px 40px rgba(45,106,45,0.15);
+  --radius:16px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden;}
+
+/* Paste the rest of the CSS here... */
